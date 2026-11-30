@@ -1,8 +1,8 @@
 {
   "_comentario_1": "--- CONFIGURACIÓN GENERAL DEL TORNEO ---",
   "fechaInicio": "30/11/2026",
-  "fechaFin": "2026-11-6T23:59:59",
-  "ultimaActualizacion": "28/09/2026 00:00",
+  "fechaFin": "2026-12-06T23:59:59",
+  "ultimaActualizacion": "30/11/2026 00:00",
   "videoFondo": "gifs/2.mp4",
   "jugadores": [
     

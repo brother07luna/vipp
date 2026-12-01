@@ -2,11 +2,11 @@
   "_comentario_1": "--- CONFIGURACIÓN GENERAL DEL TORNEO ---",
   "fechaInicio": "30/11/2026",
   "fechaFin": "2026-12-06T23:59:59",
-  "ultimaActualizacion": "30/11/2026 21:00",
+  "ultimaActualizacion": "1/12/2026 15:00",
   "videoFondo": "gifs/2.mp4",
   "jugadores": [
     
-    { "usuario": " c.alfre", "nota": "c.alfre66", "cargas": 0 },
+    { "usuario": " c.alfre", "nota": "c.alfre66", "cargas": 20000 },
     { "usuario": " m.didi", "nota": "m.didi18", "cargas": 35000 },
     { "usuario": " hgise", "nota": "hgise5596", "cargas": 0 },
     { "usuario": " jesy", "nota": "jesi4541", "cargas": 0 },

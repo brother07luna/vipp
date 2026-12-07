@@ -2,7 +2,7 @@
   "_comentario_1": "--- CONFIGURACIÓN GENERAL DEL TORNEO ---",
   "fechaInicio": "30/11/2026",
   "fechaFin": "2026-12-06T23:59:59",
-  "ultimaActualizacion": "6/12/2026 19:30",
+  "ultimaActualizacion": "7/12/2026 00:00",
   "videoFondo": "gifs/2.mp4",
   "jugadores": [
     
@@ -25,11 +25,11 @@
     { "usuario": " nachito", "nota": "nachito.09", "cargas": 30500 },
     { "usuario": " rita", "nota": "rita.fo", "cargas": 120000 },
     { "usuario": " r.ayelen", "nota": "r.ayelen73", "cargas": 0 },
-    { "usuario": " pau", "nota": "false", "cargas": 581000 },
+    { "usuario": " pau", "nota": "false", "cargas": 623500 },
     { "usuario": " c.felipe", "nota": "c.felipee", "cargas": 10500 },
     { "usuario": " adrian", "nota": "c.adriann", "cargas": 15054 },
     { "usuario": " lau82", "nota": "lau8267", "cargas": 205900 },
-    { "usuario": " tadeo", "nota": "ct.tadeo", "cargas": 572000 },
+    { "usuario": " tadeo", "nota": "ct.tadeo", "cargas": 601000 },
     { "usuario": " gisel06", "nota": "gisel0673", "cargas": 0 },
     { "usuario": " pao", "nota": "fpao6757", "cargas": 74800 }
   ]
